@@ -16,3 +16,5 @@ def calculate_total(unit_price: float, quantity: int, discount_percent: float = 
 
     subtotal = unit_price * quantity
     return round(subtotal * (1 - discount_percent / 100), 2)
+
+#c8
